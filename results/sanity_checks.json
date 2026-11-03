@@ -1,0 +1,147 @@
+{
+ "checks": [
+  {
+   "check": "table1: reproduced values equal the manuscript",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "table2: reproduced values equal the manuscript",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "table3: reproduced values equal the manuscript",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "table4: reproduced values equal the manuscript",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "table5: reproduced values equal the manuscript",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "table6: reproduced values equal the manuscript",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "E4a: last separable / first nonseparable grid values (hybrid 0.42/0.44, radial 0.04/0.06)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "E4a: theoretical thresholds lie between the bracketing grid values",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "E4b: sufficient bound (18) is lambda >= 0.396",
+   "passed": true,
+   "detail": "0.39592191584723596"
+  },
+  {
+   "check": "E4b: exact recovery observed from lambda = 0.248, failure below 0.204",
+   "passed": true,
+   "detail": "(0.24762125558040546, 0.2043876207173883)"
+  },
+  {
+   "check": "E3b: |numerical - Theorem 4 formula| < 1e-6 for lambda >= lambda_c",
+   "passed": true,
+   "detail": "3.581846004796496e-07"
+  },
+  {
+   "check": "E3b: |numerical - sqrt((g-rho)^2+lambda^2)| < 5.6e-7 below lambda_c",
+   "passed": true,
+   "detail": "5.573522606078241e-07"
+  },
+  {
+   "check": "E3a: Proposition 3 bounds hold in all runs",
+   "passed": true,
+   "detail": "400/400"
+  },
+  {
+   "check": "Formula (6): dim M3 = (L+1)(1+2 kmax) = 980",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Formula (6): dim V_(1,1)(D4) = (L+1)(1+floor(kmax/4)) = 140",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Formula (6): dim V_(1,-1)(D3) = (L+1) floor(kmax/3) = 160",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Theorem 1/Table 2: M4 in E2 is mirror-antisymmetric up to rounding (E_eq < 1e-12)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Theorem 2/Table 2: projected RKHS component of M2 is antisymmetric to machine precision",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 3: |SV(aug)| = |G| |SV(proj)| and identical signs on the test set",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "E1-E2: no convergence warnings from LIBSVM",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "E2 M4 (LIBLINEAR): iteration-limit warnings reported (informational)",
+   "passed": true,
+   "detail": "158 of 1260 fits incl. CV; 2 of 60 final fits"
+  },
+  {
+   "check": "E1-E2: test denominators mean|f(x)| > 0 in every E2 run",
+   "passed": true,
+   "detail": "E_eq is finite in all runs"
+  },
+  {
+   "check": "Proposition 1: additive scores cannot separate the polar XOR, the tensor feature can",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "E3b: halving the angular step (1440 -> 2880) changes margins by < 1e-6",
+   "passed": true,
+   "detail": "9.11e-08"
+  },
+  {
+   "check": "E3c: doubling the angular grid (2000 -> 4000) changes margins by < 1e-4",
+   "passed": true,
+   "detail": "0.00e+00"
+  },
+  {
+   "check": "(25): D4 profile has eta(C4) = eta(D4) = 1",
+   "passed": true,
+   "detail": "1.000000, 1.000000"
+  },
+  {
+   "check": "(25): chiral profile has eta(C3) = 1 but eta(D3, even) < 1 (reflection parity detected)",
+   "passed": true,
+   "detail": "1.000000, 0.7947"
+  }
+ ],
+ "rose_refinement_max_change": 9.105723763891405e-08,
+ "sector_refinement_max_change": 0.0,
+ "eta": {
+  "quad_C4": 0.9999999999999998,
+  "quad_D4": 1.0,
+  "chiral_C3": 0.999999999704569,
+  "chiral_D3_even": 0.7946928288124322
+ }
+}

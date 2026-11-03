@@ -1,0 +1,18 @@
+2026-11-03 17:56:43 N=100 reps=20 wall=13.1s mean acc (%) {'rbf': np.float64(66.44), 'rbf_inv': np.float64(79.97), 'lin_full': np.float64(65.99), 'lin_red': np.float64(80.07), 'lin_hyb': np.float64(50.85)}
+2026-11-03 17:56:43   N=100 rbf: mean train time 0.148s, solver=LIBSVM, mean n_iter=290, convergence warnings=0
+2026-11-03 17:56:43   N=100 rbf_inv: mean train time 0.195s, solver=LIBSVM, mean n_iter=505, convergence warnings=0
+2026-11-03 17:56:43   N=100 lin_full: mean train time 0.315s, solver=LIBSVM, mean n_iter=318, convergence warnings=0
+2026-11-03 17:56:43   N=100 lin_red: mean train time 0.205s, solver=LIBLINEAR, mean n_iter=564, convergence warnings=4
+2026-11-03 17:56:43   N=100 lin_hyb: mean train time 0.070s, solver=LIBSVM, mean n_iter=2229, convergence warnings=0
+2026-11-03 17:57:44 N=400 reps=20 wall=60.4s mean acc (%) {'rbf': np.float64(78.78), 'rbf_inv': np.float64(83.14), 'lin_full': np.float64(78.59), 'lin_red': np.float64(83.47), 'lin_hyb': np.float64(51.54)}
+2026-11-03 17:57:44   N=400 rbf: mean train time 0.389s, solver=LIBSVM, mean n_iter=1062, convergence warnings=0
+2026-11-03 17:57:44   N=400 rbf_inv: mean train time 0.749s, solver=LIBSVM, mean n_iter=1133, convergence warnings=0
+2026-11-03 17:57:44   N=400 lin_full: mean train time 1.875s, solver=LIBSVM, mean n_iter=746, convergence warnings=0
+2026-11-03 17:57:44   N=400 lin_red: mean train time 0.924s, solver=LIBLINEAR, mean n_iter=410, convergence warnings=40
+2026-11-03 17:57:44   N=400 lin_hyb: mean train time 0.241s, solver=LIBSVM, mean n_iter=32934, convergence warnings=0
+2026-11-03 18:02:18 N=1600 reps=20 wall=274.6s mean acc (%) {'rbf': np.float64(82.71), 'rbf_inv': np.float64(84.15), 'lin_full': np.float64(82.9), 'lin_red': np.float64(84.31), 'lin_hyb': np.float64(51.07)}
+2026-11-03 18:02:18   N=1600 rbf: mean train time 2.694s, solver=LIBSVM, mean n_iter=6096, convergence warnings=0
+2026-11-03 18:02:18   N=1600 rbf_inv: mean train time 4.461s, solver=LIBSVM, mean n_iter=3050, convergence warnings=0
+2026-11-03 18:02:18   N=1600 lin_full: mean train time 9.628s, solver=LIBSVM, mean n_iter=3219, convergence warnings=0
+2026-11-03 18:02:18   N=1600 lin_red: mean train time 2.706s, solver=LIBLINEAR, mean n_iter=3404, convergence warnings=114
+2026-11-03 18:02:18   N=1600 lin_hyb: mean train time 1.629s, solver=LIBSVM, mean n_iter=50618, convergence warnings=0

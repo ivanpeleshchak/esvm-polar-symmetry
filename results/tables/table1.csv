@@ -1,0 +1,11 @@
+Series,Model,Features,N = 100,N = 400,N = 1600
+E1 (D4),M1: conventional RBF,-,77.1 ± 4.1,85.3 ± 1.0,88.1 ± 0.3
+E1 (D4),M2: projected RBF,-,86.0 ± 1.5,88.4 ± 0.7,88.9 ± 0.4
+E1 (D4),M3: full harmonic,980,72.8 ± 3.0,82.0 ± 1.0,87.2 ± 0.5
+E1 (D4),M4: selected harmonic,140,84.0 ± 1.9,87.8 ± 0.8,88.5 ± 0.3
+E1 (D4),M5: hybrid 3D,3,76.6 ± 4.1,78.4 ± 1.2,79.8 ± 0.8
+"E2 (D3, chi_S = -1)",M1: conventional RBF,-,66.4 ± 3.8,78.8 ± 1.1,82.7 ± 0.6
+"E2 (D3, chi_S = -1)",M2: projected RBF,-,80.0 ± 2.4,83.1 ± 0.7,84.1 ± 0.5
+"E2 (D3, chi_S = -1)",M3: full harmonic,980,66.0 ± 2.6,78.6 ± 1.1,82.9 ± 0.7
+"E2 (D3, chi_S = -1)",M4: selected harmonic,160,80.1 ± 1.6,83.5 ± 0.7,84.3 ± 0.4
+"E2 (D3, chi_S = -1)",M5: hybrid 3D,3,50.9 ± 2.1,51.5 ± 2.2,51.1 ± 2.0
