@@ -1,4 +1,17 @@
-# esvm-polar-symmetry — reproduction package (v1.0.0)
+# esvm-polar-symmetry
+
+## Revised experiments for manuscript symmetry-4731370
+
+- [Download the revised reproduction archive](https://github.com/ivanpeleshchak/esvm-polar-symmetry/releases/download/v1.0.0/esvm-polar-symmetry_symmetry-4731370_revised_experiments.zip)
+- [View the revised results, diagnostics, figures, and reproduction instructions](revision/README.md)
+
+The revised archive includes the original experiment code and baseline results
+under `src/` and `results/`, and the updated analysis and results under `revision/`.
+The original baseline archive remains available on the [v1.0.0 release page](https://github.com/ivanpeleshchak/esvm-polar-symmetry/releases/tag/v1.0.0).
+
+## Original v1.0.0 baseline
+
+The commands and manuscript references below describe the original baseline.
 
 Code and results for the computational experiments (Section 6) of
 
